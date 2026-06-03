@@ -1,0 +1,226 @@
+:root {
+  --bg-brown: brown;
+  --bg-lightsalmon: lightsalmon;
+  --text-saddlebrown: saddlebrown;
+  --text-black: black;
+  --btn-bg-transparent: rgba(0, 0, 0, 0.0);
+  --btn-border: black;
+  --border-radius-lg: 20px;
+  --border-radius-md: 8px;
+  --color-hotpink: hotpink;
+  --text-secondary: #555;
+  --bg-limegreen: limegreen;
+  --border-seagreen: seagreen;
+  --bg-lightyellow: lightyellow;
+  --border-darkgreen: darkgreen;
+  --text-tan: tan;
+  --text-darkgreen: darkgreen;
+  --bg-lightcoral: lightcoral;
+  --border-indianred: indianred;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.kea {
+  background-color: var(--bg-brown);
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.fe {
+  background-color: var(--bg-lightsalmon);
+  margin-bottom: 0;
+  padding: 0;
+}
+
+.one {
+  color: var(--text-saddlebrown);
+  cursor: pointer;
+}
+
+.two {
+  color: var(--text-black);
+}
+
+p {
+  color: var(--text-black);
+}
+
+.button, .buttonn {
+  color: var(--text-black);
+  background-color: var(--btn-bg-transparent);
+  border-color: var(--btn-border);
+  border-radius: var(--border-radius-lg);
+  cursor: pointer;
+  font-size: 30px;
+  height: 80px;
+}
+
+.button {
+  width: auto; /* или задайте конкретное значение */
+}
+
+.buttonn {
+  width: 500px;
+}
+
+/* Центрирование и выравнивание кнопок через контейнер */
+.buttons-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px; /* отступ между кнопками */
+  margin-top: 20px;
+}
+
+.search {
+  background-color: var(--bg-lightyellow);
+  border-color: var(--border-darkgreen);
+  border-radius: 10px;
+  font-size: 20px;
+}
+
+.three {
+  color: var(--color-hotpink);
+}
+
+.yep {
+  font-size: 1em;
+  color: var(--text-secondary);
+  margin: 10px 0;
+  text-align: center;
+}
+
+h3 {
+  color: var(--text-black);
+  cursor: pointer;
+}
+
+li {
+  cursor: pointer;
+}
+
+.OutMore {
+  color: chocolate;
+  background: var(--bg-limegreen);
+  cursor: pointer;
+  border-color: var(--border-seagreen);
+  border-radius: var(--border-radius-md);
+}
+
+.Search {
+  color: var(--text-tan);
+}
+
+.Menu {
+  color: var(--text-darkgreen);
+}
+
+.container {
+  display: flex;
+  align-items: center; /* вместо align-content */
+  justify-content: space-between;
+  padding: 0 20px; /* отступы по краям */
+}
+
+.container ul {
+  list-style: none;
+  display: flex;
+  gap: 40px; /* равномерные отступы между пунктами */
+  margin: 0; /* сброс стандартных отступов ul */
+  padding: 0;
+}
+
+.container li {
+  font-size: 20px;
+  color: var(--text-black);
+}
+
+.container a {
+  text-decoration: none;
+  color: var(--text-black);
+}
+
+.main-container {
+  background-image: url(./img/ajy.png); /* относительный путь */
+  background-repeat: no-repeat;
+  background-position: center;
+  max-width: 1500px;
+  height: 650px;
+}
+
+.img-containerr {
+  display: inline-flex;
+  position: relative;
+  left: 1150px;
+  min-width: 70px;
+  min-height: 70px;
+}
+
+.p-one {
+  text-align: center;
+  color: var(--text-black);
+  font-size: 40px;
+  /* position: relative и смещения лучше заменить на Flex/Grid */
+}
+
+.tickets {
+  color: var(--text-black);
+  background-color: var(--bg-lightcoral);
+  border-color: var(--border-indianred);
+  border-radius: 40px;
+  cursor: pointer;
+  font-size: 30px;
+  width: 250px;
+  height: 100px;
+}
+
+.footer-container {
+  background-color: var(--bg-brown);
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-container ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.footer-container li {
+  font-size: 20px;
+  color: var(--text-black);
+  padding: 0 15px;
+}
+
+.beast {
+  /* float: center не существует; используйте Flex/Grid для центрирования */
+  width: 290px;
+  height: 280px;
+  margin: 30px;
+  border-color: saddlebrown;
+}
+
+.main-containerr {
+  background-image: url(./img/ajy2.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.o, .s, .c, .j {
+  font-size: 25px;
+  background-color: chocolate; /* можно заменить на переменную */
+  width: 290px;
+  height: 40px;
+}
+
+.s {
+  background-color: peru;
+}
